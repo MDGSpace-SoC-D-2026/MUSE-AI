@@ -1,0 +1,5 @@
+Python: Main programming Language
+Librosa: Resampling, loading and audio segmentation
+NumPy: Handle audio arrays
+SciPy: Apply digital filters and signal-processing operations
+SoundFile: Read and write audio data
