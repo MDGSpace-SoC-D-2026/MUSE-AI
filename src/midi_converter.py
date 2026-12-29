@@ -8,5 +8,6 @@ def bin_to_midi(bin_num, min_midi=24):
 def midi_to_pitch_class(midi_num):
     return notes[midi_num%12]
 
+# Midi num to frequency
 def midi_to_frequency(midi_num):
     return 440 * (2**((midi_num-69)/12))
