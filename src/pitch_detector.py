@@ -1,3 +1,4 @@
+# Compares the loudness with the threshold
 def detect_bins(frame, threshold):
     if(max(frame) == 0):
         return list(range(len(frame)))
