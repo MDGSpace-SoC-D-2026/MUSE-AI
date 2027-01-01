@@ -1,6 +1,7 @@
 from src.chroma_extractor import frame_to_chroma, extract_chroma
 import numpy as np
 
+# Enables to extract the notes at spaced time intervals by giving there MIDI value
 def test_frame_to_chroma():
     frame = [0] * 24
     frame[0] = 1.0 #C
