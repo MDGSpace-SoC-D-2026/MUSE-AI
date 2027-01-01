@@ -1,6 +1,8 @@
 from src.midi_converter import bin_to_midi
 import numpy as np
 
+# analyses each bin and detects the chroma (Like how much C2 and C6 are there, fall in the same bin the 'C' note) 
+# frame is the input array of loudness
 def frame_to_chroma(frame, min_midi=24):
     result = [0] * 12
 
@@ -11,6 +13,7 @@ def frame_to_chroma(frame, min_midi=24):
     
     return result
 
+# Applies the above function on the whole audio file over all the bins which is a 2d array, each column is analysed by th function above
 def extract_chroma(mags, min_midi=24):
     frames = mags.shape[1]
     result = np.zeros((12, frames))
